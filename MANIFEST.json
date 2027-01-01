@@ -1,0 +1,132 @@
+{
+  "upstream": "https://github.com/cursor/plugins",
+  "commit": "6806285baa693aa11896f68bdb1b9d12d54ff779",
+  "principle_count": 24,
+  "files": [
+    {
+      "path": "skills/principle-attack-the-premise/SKILL.md",
+      "git_blob_sha1": "5ee25b02e701ca3e304122248a412d2372ab097c",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-attack-the-premise/SKILL.md"
+    },
+    {
+      "path": "skills/principle-boundary-discipline/SKILL.md",
+      "git_blob_sha1": "95b2209ce7d15ddbca7c2bf6ef3626ffdc8d595e",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-boundary-discipline/SKILL.md"
+    },
+    {
+      "path": "skills/principle-build-the-lever/SKILL.md",
+      "git_blob_sha1": "8f9b5a931b10839ad5ef71ce43d5411c2c7a1f6b",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-build-the-lever/SKILL.md"
+    },
+    {
+      "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
+      "git_blob_sha1": "4a96f77fe70e36cb030f9c5efa142f66877bf58a",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-encode-lessons-in-structure/SKILL.md"
+    },
+    {
+      "path": "skills/principle-exhaust-the-design-space/SKILL.md",
+      "git_blob_sha1": "395a0839126bb231430a9c9da02ebab5422557d5",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-exhaust-the-design-space/SKILL.md"
+    },
+    {
+      "path": "skills/principle-experience-first/SKILL.md",
+      "git_blob_sha1": "5ea51741302cf3af4cc0b90ec70815bd3208dbf2",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-experience-first/SKILL.md"
+    },
+    {
+      "path": "skills/principle-explain-the-number/SKILL.md",
+      "git_blob_sha1": "7ff00fcf8805872cfb500308ed2bdf5fdd5d6b8b",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-explain-the-number/SKILL.md"
+    },
+    {
+      "path": "skills/principle-fix-root-causes/SKILL.md",
+      "git_blob_sha1": "b5e41168eb5944f583cf1d225e39552a48473dfe",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-fix-root-causes/SKILL.md"
+    },
+    {
+      "path": "skills/principle-foundational-thinking/SKILL.md",
+      "git_blob_sha1": "4571b23e34a5037d44c152d966e37650450c9724",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-foundational-thinking/SKILL.md"
+    },
+    {
+      "path": "skills/principle-guard-the-context-window/SKILL.md",
+      "git_blob_sha1": "0a1d3cfcf4539fe048887174000fecbf2fa40e81",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-guard-the-context-window/SKILL.md"
+    },
+    {
+      "path": "skills/principle-laziness-protocol/SKILL.md",
+      "git_blob_sha1": "016c3c7c8dfffd995c1a02135a62248e6625879b",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-laziness-protocol/SKILL.md"
+    },
+    {
+      "path": "skills/principle-make-operations-idempotent/SKILL.md",
+      "git_blob_sha1": "7c61fe4b203bfae1de7db570af4c57fd0ba0a3d3",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-make-operations-idempotent/SKILL.md"
+    },
+    {
+      "path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "git_blob_sha1": "57ddd7b27d06ba4ee9e2d3811880476a18b88df6",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md"
+    },
+    {
+      "path": "skills/principle-minimize-reader-load/SKILL.md",
+      "git_blob_sha1": "19dd4876d6e92c04caa2729d37ac87ac126d20ed",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-minimize-reader-load/SKILL.md"
+    },
+    {
+      "path": "skills/principle-model-the-domain/SKILL.md",
+      "git_blob_sha1": "88ba012f47bd51b2db0758c657610d56f871e1ba",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-model-the-domain/SKILL.md"
+    },
+    {
+      "path": "skills/principle-never-block-on-the-human/SKILL.md",
+      "git_blob_sha1": "4f59bdc69f79d536b30b0014a563ed3be05b8b62",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-never-block-on-the-human/SKILL.md"
+    },
+    {
+      "path": "skills/principle-outcome-oriented-execution/SKILL.md",
+      "git_blob_sha1": "c49be0bc74783f0dee013101365ae09b2abb48a2",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-outcome-oriented-execution/SKILL.md"
+    },
+    {
+      "path": "skills/principle-prove-it-works/SKILL.md",
+      "git_blob_sha1": "1c293b3c3ad0f7cb021858b17e7588d30a0a1acb",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-prove-it-works/SKILL.md"
+    },
+    {
+      "path": "skills/principle-redesign-from-first-principles/SKILL.md",
+      "git_blob_sha1": "5ca5246cbb0fa08884ce17b0d22c117ae1ad67b8",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-redesign-from-first-principles/SKILL.md"
+    },
+    {
+      "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "git_blob_sha1": "6a4c3b876b694097a12003996588f557d2b55d0e",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md"
+    },
+    {
+      "path": "skills/principle-sequence-verifiable-units/SKILL.md",
+      "git_blob_sha1": "3998185a29f287f6f30f0909c98ac4e2af5ddb97",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-sequence-verifiable-units/SKILL.md"
+    },
+    {
+      "path": "skills/principle-subtract-before-you-add/SKILL.md",
+      "git_blob_sha1": "b8740ba6f06922d8e7ef3b23f9fb16e0fc4a876f",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-subtract-before-you-add/SKILL.md"
+    },
+    {
+      "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+      "git_blob_sha1": "094b9427aa64294afd64d83e9495a5ee303631e0",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-test-behavior-not-implementation/SKILL.md"
+    },
+    {
+      "path": "skills/principle-type-system-discipline/SKILL.md",
+      "git_blob_sha1": "852aab0340246c0d0dfd59ea6be962ce40a31272",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-type-system-discipline/SKILL.md"
+    },
+    {
+      "path": "LICENSE-PSTACK",
+      "git_blob_sha1": "6b5400237fdf6545be0b8fae370d6f2fcff8fb25",
+      "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/LICENSE"
+    }
+  ]
+}
