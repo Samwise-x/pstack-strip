@@ -27,9 +27,10 @@ Open one pull request containing these five artifacts under `research/pass-01/<a
 
 ## What is known
 
-- Research repository and branch point: [`Samwise-x/pstack-strip` at `f3f15b98040c602e778f39db0d3c5a9a8857e114`](https://github.com/Samwise-x/pstack-strip/commit/f3f15b98040c602e778f39db0d3c5a9a8857e114).
+- Research repository and branch point: [`Samwise-x/pstack-strip` at `2c0f569f0ca6ccea09c038faf6a7cb09dbcc49cb`](https://github.com/Samwise-x/pstack-strip/commit/2c0f569f0ca6ccea09c038faf6a7cb09dbcc49cb).
 - Authoritative upstream source: [`cursor/plugins` at `6806285baa693aa11896f68bdb1b9d12d54ff779`](https://github.com/cursor/plugins/tree/6806285baa693aa11896f68bdb1b9d12d54ff779). The `pstack/` tree is `defc4895e1ba72b7192d051a9560ee9d0c6ad363`.
-- Read `UPSTREAM_BASELINE.md` and `UPSTREAM_INVENTORY.json`. Initialize the pinned checkout with `git submodule update --init upstream/cursor-plugins`, or read upstream files at the full SHA.
+- Read `UPSTREAM_BASELINE.md` and `UPSTREAM_INVENTORY.json`.
+- Repository-only source: the pinned, verified snapshot is under `upstream/source/` at commit `2c0f569f0ca6ccea09c038faf6a7cb09dbcc49cb`. Read `upstream/source/<upstream-relative-path>` directly; cite the original upstream path and pinned SHA. No submodule checkout is required for the 643 canonical files and 636 adjacent candidates. Record any source outside that scope as an access gap if you cannot fetch it.
 - The 24 extracted principle skills are a subset. The full research scope starts with all 643 tracked `pstack/` files. The 636 adjacent entries are candidates awaiting examination.
 
 ## Constraints

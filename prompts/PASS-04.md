@@ -39,6 +39,8 @@ Submit one independent pull request containing these five artifacts under `resea
 - Pinned upstream: `6806285baa693aa11896f68bdb1b9d12d54ff779`.
 - Resolve all six handoff fields to the accepted artifacts before analysis. If any is unavailable, return `BLOCKED` with the missing input.
 
+- Repository-only source: the pinned, verified snapshot is under `upstream/source/` at commit `2c0f569f0ca6ccea09c038faf6a7cb09dbcc49cb`. Read `upstream/source/<upstream-relative-path>` directly; cite the original upstream path and pinned SHA. No submodule checkout is required for the 643 canonical files and 636 adjacent candidates. Record any source outside that scope as an access gap if you cannot fetch it.
+
 ## Constraints
 
 - Work independently on `pass-04/<agent-id>`. Confine the PR diff to `research/pass-04/<agent-id>/`, including validation helpers.

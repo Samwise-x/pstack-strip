@@ -24,6 +24,8 @@ What is known
 - Research preparation commit: f3f15b98040c602e778f39db0d3c5a9a8857e114. [Research repository](https://github.com/Samwise-x/pstack-strip)
 - Pinned upstream: 6806285baa693aa11896f68bdb1b9d12d54ff779. The preparation inventory contains 643 canonical files and 636 adjacent candidates. The accepted Pass 01 ledger supplies the disposition of those candidates. [Pinned upstream](https://github.com/cursor/plugins/tree/6806285baa693aa11896f68bdb1b9d12d54ff779)
 - The two handoff fields above are commissioning inputs. Resolve both to the accepted artifacts before analysis. If either is unavailable, return BLOCKED with the missing input.
+- Repository-only source: the pinned, verified snapshot is under `upstream/source/` at commit `2c0f569f0ca6ccea09c038faf6a7cb09dbcc49cb`. Read `upstream/source/<upstream-relative-path>` directly; cite the original upstream path and pinned SHA. No submodule checkout is required for the 643 canonical files and 636 adjacent candidates. Record any source outside that scope as an access gap if you cannot fetch it.
+
 Constraints
 - Work independently on pass-02/<agent-id>. Use the accepted Pass 01 commit as the research input. Keep the PR diff confined to research/pass-02/<agent-id>/, including validation helpers.
 - Preserve the upstream pin, canonical sources and accepted Pass 01 artifacts. Record newly discovered dependencies in REPORT.md as Pass 01 discrepancies with source citations.
