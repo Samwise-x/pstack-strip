@@ -1,0 +1,32 @@
+PASS 02 | Behavioral decomposition
+Objective
+At the pinned upstream revision, document how P-Stack moves from an initiating event to a decision, action, handoff or stop. Use the accepted Pass 01 graph to locate the relevant sources. For each behavior, establish what triggers it, who decides, who acts, what carries forward, and what permits or prevents completion.
+
+The deliverable must let Pass 03 trace any required host capability to the specific behavior that uses it and the source that establishes the requirement.
+Done
+Submit one independent pull request containing these five artifacts under research/pass-02/<agent-id>/.
+Artifact	Required contents
+BEHAVIOR_CONTRACTS.json	One record per distinct behavior. Include ID, owning source, trigger, preconditions, inputs, decision owner, executing actor, ordered actions, outputs or side effects, completion condition and evidence IDs. Mark obligations as required, default or optional.
+LIFECYCLE_TRANSITIONS.json	Record from, trigger, guard, actor, action, to and evidence_ids. Capture branches, overrides, delegation, return, retry, pause, resume, cancellation and failure wherever the source defines them. Record what state or artifact crosses each handoff.
+COVERAGE_LEDGER.json	Account for all 643 canonical files and every adjacent file accepted as relevant in Pass 01. Record inspection status separately from behavioral disposition. Link each skill, playbook and agent role to contract IDs, supporting evidence or a specific unresolved question.
+EVIDENCE.jsonl	Give each source observation and validation run a unique ID. Preserve source locators for observations and the command, UTC timestamp, exit status and raw output for validation runs.
+REPORT.md	State the verdict, coverage counts, unresolved semantics and Pass 01 discrepancies. Include three source-backed walkthroughs: /poteto-mode routing into a playbook, a delegated task returning to its caller, and an autonomous run reaching a stop or resume decision. Cite contract and transition IDs at each step.
+Proof
+- Make independent submissions comparable. Derive each contract ID from its canonical repository-relative path and a descriptive behavior key. For example, use <path>#<behavior-key>. Document the convention. Give shared behavior one owning contract and link its callers. Record a caller-specific override separately.
+- Prove each transition at its origin. Cite upstream SHA, path, Git blob hash and line range. Link the corresponding Pass 01 node or edge where present. When a handoff spans two files, cite the caller’s dispatch and the recipient’s entry condition. Mark either side unspecified if the source is silent.
+- Distinguish instruction from enforcement. A playbook directing a reviewer to work read-only establishes an obligation. A claim that the host blocks writes requires evidence of the mechanism that blocks them. Apply the same standard to mandatory skill reads, approval gates and stop conditions.
+- Preserve exceptions and ordering. If fresh delegation is the default and resumption is allowed when a worker holds unique state, record both routes and their selection condition. Claim a fixed order only where the source establishes one.
+- Include rerunnable checks for coverage, unique IDs, valid references and resolvable evidence locators. Reconcile inspected, uninspected and unavailable counts against the accepted scope. List semantic gaps separately from inspection gaps.
+- Return COMPLETE when all in-scope items have been inspected, every required walkthrough is traced as far as the source permits, and all integrity checks pass. A documented silence or contradiction may remain open. An unread required source, unaccounted item or failed integrity check yields PARTIAL.
+What is known
+- Accepted Pass 01 commit: <accepted-pass-01-commit-sha>
+- Accepted Pass 01 artifact directory: <accepted-pass-01-artifact-directory>
+- Research preparation commit: f3f15b98040c602e778f39db0d3c5a9a8857e114. [Research repository](https://github.com/Samwise-x/pstack-strip)
+- Pinned upstream: 6806285baa693aa11896f68bdb1b9d12d54ff779. The preparation inventory contains 643 canonical files and 636 adjacent candidates. The accepted Pass 01 ledger supplies the disposition of those candidates. [Pinned upstream](https://github.com/cursor/plugins/tree/6806285baa693aa11896f68bdb1b9d12d54ff779)
+- The two handoff fields above are commissioning inputs. Resolve both to the accepted artifacts before analysis. If either is unavailable, return BLOCKED with the missing input.
+Constraints
+- Work independently on pass-02/<agent-id>. Use the accepted Pass 01 commit as the research input. Keep the PR diff confined to research/pass-02/<agent-id>/, including validation helpers.
+- Preserve the upstream pin, canonical sources and accepted Pass 01 artifacts. Record newly discovered dependencies in REPORT.md as Pass 01 discrepancies with source citations.
+- Conduct static analysis. Preserve upstream tool names, role names and conditions. Label claims that require runtime observation.
+- Limit this pass to behavioral decomposition. Reserve host-dependency classification for Pass 03 and replacement research for Pass 04.
+- Submit the PR against main for operator review. Return its URL, head SHA, verdict and outstanding gaps. Stop at submission.
