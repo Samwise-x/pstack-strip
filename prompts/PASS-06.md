@@ -4,7 +4,7 @@
 
 Independently challenge every accepted Pass 05 architecture against the same pinned P-Stack behavior, dependency and capability contracts. Determine which design, if any, satisfies the mandatory obligations, and produce a defensible synthesis and implementation handoff.
 
-No candidate earns acceptance by consensus, elegance, or an aggregate score that conceals a failed mandatory gate. Pass 07 implementation and all production promotion remain the operator's responsibility.
+No candidate earns acceptance by consensus, elegance, or an aggregate score that conceals a failed mandatory gate. All implementation and production promotion remain the operator's responsibility.
 
 ## Done
 
@@ -14,7 +14,7 @@ Submit one PR containing these six artifacts under `research/pass-06/<agent-id>/
 |---|---|
 | `ADVERSARIAL_MATRIX.json` | One record per candidate and obligation, with stable IDs, claim, counterexample or test, expected behavior, actual evidence, verdict and evidence IDs. Include cross-component risks and candidate-specific failure cases. |
 | `REGRESSION_RESULTS.json` | Reproducible tests against the pinned upstream behavioral baseline and available candidate artifacts. Record expected/observed outcomes, negative controls, environment, execution status, raw evidence references and coverage. Distinguish `PASS`, `FAIL`, `UNVERIFIED` and justified `N/A`. |
-| `SYNTHESIS.json` | Evidence-backed recommendation for Pass 07 implementation or explicit no-selection verdict; keep that recommendation distinct from runtime promotion. Trace each retained/grafted component to its candidate, requirement, test evidence, interface compatibility and unresolved risk. Include the final dependency/authority boundaries and ordered implementation gates. |
+| `SYNTHESIS.json` | Evidence-backed recommendation for subsequent implementation or explicit no-selection verdict; keep that recommendation distinct from runtime promotion. Trace each retained/grafted component to its candidate, requirement, test evidence, interface compatibility and unresolved risk. Include the final dependency/authority boundaries and ordered implementation gates. |
 | `IMPLEMENTATION_PATCHES/` | Reviewable, unapplied patches and/or precise change specifications, each scoped to a verifiable vertical slice. Include target paths, base SHA, dependencies, acceptance predicates and rollback instructions. |
 | `EVIDENCE.jsonl` | Stable source observations, test receipts and decision records. Include exact source/candidate revisions, file/line or object locators, command, UTC timestamp, exit status and raw output wherever applicable. |
 | `REPORT.md` | Verdict, mandatory-gate outcomes, common comparison criteria, rejected claims, regression coverage, remaining risks, recommendation, and next authorized implementation step. |
@@ -29,7 +29,7 @@ Submit one PR containing these six artifacts under `research/pass-06/<agent-id>/
 - Complete the independent candidate matrix before synthesis. Retain or graft components only when their behavior and interface compatibility are supported by evidence. Re-evaluate the synthesized design as a whole; component-level PASS does not establish end-to-end equivalence.
 - Verify patches against their pinned base using non-applying checks where technically possible. Record any unrun checks. An apply-check is structural evidence, not behavioral proof.
 - Include rerunnable integrity checks for candidate/requirement coverage, stable IDs, valid references, evidence locators, verdict consistency and patch applicability.
-- Research verdict is `COMPLETE` when all accepted candidates and obligations are accounted for and integrity checks pass; otherwise `PARTIAL`. Separately return `PROMOTABLE` or `NOT_PROMOTABLE`. If no candidate meets the mandatory runtime gates, return `NOT_PROMOTABLE` with the smallest next proof required. A design may be recommended for operator-led Pass 07 implementation only if its unverified obligations, acceptance predicates and blockers are explicit. A complete research pass may legitimately produce no winner.
+- Research verdict is `COMPLETE` when all accepted candidates and obligations are accounted for and integrity checks pass; otherwise `PARTIAL`. Separately return `PROMOTABLE` or `NOT_PROMOTABLE`. If no candidate meets the mandatory runtime gates, return `NOT_PROMOTABLE` with the smallest next proof required. A design may be recommended for operator-led implementation only if its unverified obligations, acceptance predicates and blockers are explicit. A complete research pass may legitimately produce no winner.
 
 ## What is known
 
