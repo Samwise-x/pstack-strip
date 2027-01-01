@@ -1,0 +1,19 @@
+{
+  "upstream": "https://github.com/cursor/plugins",
+  "commit": "6806285baa693aa11896f68bdb1b9d12d54ff779",
+  "canonical_count": 643,
+  "adjacent_candidate_count": 636,
+  "additional_license_count": 1,
+  "vendored_path_count": 1280,
+  "vendored_root": "upstream/source",
+  "source_inventory": "UPSTREAM_INVENTORY.json",
+  "additional_files": [
+    {
+      "path": "cursor-team-kit/LICENSE",
+      "mode": "100644",
+      "git_blob_sha1": "ca2bba771cd39dbef6acf96b52481133983451f3",
+      "size": 1063
+    }
+  ],
+  "scope": "Complete pstack/ plus adjacent candidates from the original inventory, not the unrelated remainder of the Cursor plugins monorepo."
+}
