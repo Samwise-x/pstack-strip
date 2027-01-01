@@ -124,7 +124,7 @@
       "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/skills/principle-type-system-discipline/SKILL.md"
     },
     {
-      "path": "LICENSE-PSTACK",
+      "path": "LICENSE",
       "git_blob_sha1": "6b5400237fdf6545be0b8fae370d6f2fcff8fb25",
       "source": "https://github.com/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/LICENSE"
     }
